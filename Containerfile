@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora-minimal:latest@sha256:c585a3547103d76f76e847215c69aa13cc3d0df322c864e2c1dc7ee34b999e0d
+FROM quay.io/fedora/fedora-minimal:latest@sha256:405f122b93a82a1e53b7a216d7f67ff14f4792e76ebc31c3a0acebf07d5d1c91
 
 RUN set -x \
   && microdnf -y install rtorrent \
